@@ -1,0 +1,5 @@
+require("lsp.lan_lua")
+require("lsp.golang")
+require("lsp.rust")
+require("lsp.vtls")
+require("lsp.eslint")
